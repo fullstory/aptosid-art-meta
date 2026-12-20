@@ -11,17 +11,17 @@ Vcs-Git: https://github.com/fullstory/aptosid-art-meta.git
 Package: aptosid-art-grub2
 Architecture: all
 Depends: ${misc:Depends},
- aptosid-art-grub-nemesis | aptosid-art-grub-theme
+ aptosid-art-grub-psamathe | aptosid-art-grub-theme
 Description: aptosid meta theme for grub2
  This metapackage pulls in a grub2 theme, it defaults to the release specific
  grub theme of the current release.
  .
- The current default is: aptosid 2015-01 (Νέμεσις)
+ The current default is: aptosid 2027-01 (Ψαμάθη)
 
 Package: aptosid-art-kde
 Architecture: all
 Depends: ${misc:Depends},
- aptosid-art-kde-nemesis | aptosid-art-kde-theme
+ aptosid-art-kde-psamathe | aptosid-art-kde-theme
 Provides: sddm-theme
 Description: virtual package for KDE themes in aptosid
  This metapackage pulls in the artwork themes for the K Desktop Environment
@@ -29,19 +29,19 @@ Description: virtual package for KDE themes in aptosid
  (aptosid-art-kde-theme), it defaults to the release specific KDE themes of the
  current release.
  .
- The current default is: aptosid 2013-02 (Νέμεσις)
+ The current default is: aptosid 2027-01 (Ψαμάθη)
 
 Package: aptosid-art-wallpaper
 Architecture: all
 Depends: ${misc:Depends},
- aptosid-art-wallpaper-nemesis | aptosid-art-wallpaper-theme
+ aptosid-art-wallpaper-psamathe | aptosid-art-wallpaper-theme
 Description: virtual package for wallpapers in aptosid
  This metapackage pulls in the wallpaper package for various desktop
  environments and window managers, while versions of all wallpapers used in
  aptosid are accepted (aptosid-art-wallpaper-theme), it defaults to the release
  specific wallpaper package of the current release.
  .
- The current default is: aptosid 2013-02 (Νέμεσις)
+ The current default is: aptosid 2027-01 (Ψαμάθη)
 
 Package: aptosid-art-xfce
 Architecture: all
