@@ -1,9 +1,5 @@
-aptosid-art-meta (20261221.1) UNRELEASED; urgency=medium
+aptosid-art-meta (20261221.1) unstable; urgency=medium
 
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
-
-  [ Kel Modderman ]
   * Default to the Ψαμάθη (psamathe) GRUB theme, KDE theme and
     wallpaper.
 
